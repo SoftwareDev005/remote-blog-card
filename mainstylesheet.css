@@ -1,0 +1,144 @@
+/* Global Rules */
+
+
+/* COLORS */
+:root {
+    --background-color: #f4d04e;
+    --card-shadow: #111;
+    --card-background: #fff;
+    --p-text: #6b6b6b;
+}
+
+
+/* Font type */
+@font-face {
+    font-family: "figtree";
+    src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+body {
+    font-family: "figtree";
+}
+
+
+
+/* Default Styles */
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    display: flex;
+    flex-flow: column;
+    min-height: 100vh;
+
+}
+
+main {
+    flex: 1;
+
+}
+
+/* Card */
+
+.blog-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+article {
+    background-color: var(--card-background);
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    /* border: solid 2px red; */
+    border-radius: 8px;
+    /* card size */
+    width: 384px;
+    height: 522px;
+
+    /* card spacing */
+    margin: 250px;
+    padding: 15px;
+    gap: 15px;
+
+    /* shadow */
+    /* box-shadow: 0 4px 12px 2px rgba(0, 0, 0, 0.15); */
+    box-shadow: 10px 10px black;
+
+    & .img-container {
+        /* border: dashed 3px black; */
+        width: 336px;
+        height: 200px;
+        border-radius: 8px;
+
+        & img {
+            display: block;
+            max-width: 400px;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    }
+
+    /* content container */
+    & .content {
+        /* border: solid 3px rebeccapurple; */
+        display: flex;
+        flex-flow: column;
+        height: 194px;
+        width: 336px;
+        justify-content: space-between;
+
+        & h1 {
+            font-size: 24px;
+            line-height: 150%;
+
+            &:hover,
+            &:target {
+                color: var(--background-color);
+                cursor: pointer;
+            }
+        }
+
+        & p:nth-of-type(1) {
+            align-self: flex-start;
+            background-color: var(--background-color);
+            border-radius: 5px;
+            font-weight: bolder;
+            padding: 5px;
+
+        }
+
+        & p:nth-of-type(2) {
+            font-weight: 500;
+        }
+
+        & p:nth-of-type(3) {
+            color: var(--p-text);
+        }
+    }
+
+    /* author */
+    .author {
+        /* border: solid 3px red; */
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+
+        & img {
+            width: 1.5rem;
+        }
+
+    }
+
+}
